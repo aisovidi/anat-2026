@@ -146,7 +146,8 @@ def api_verificar_qr(token):
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))
 
-        return jsonify(resultado="CODIGO_NO_ENCONTRADO"), 404
+        if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))
     if x.get("status") != "EMITIDO CORRECTAMENTE":
         return jsonify(resultado="CERTIFICADO_NO_VALIDO"), 410
     return jsonify(resultado="CERTIFICADO_REGISTRADO", certificado=public_view(x))
