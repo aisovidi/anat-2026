@@ -7,7 +7,7 @@ app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
 
 DATA_PATH = os.environ.get(
     "ANAT_REGISTRY_PATH",
-    os.path.join(os.path.dirname(__file__), "private", "registry.json")
+    "/etc/secrets/registry.json"
 )
 HOME = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
